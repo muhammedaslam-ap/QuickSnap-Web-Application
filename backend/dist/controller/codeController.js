@@ -1,8 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CodeController = void 0;
-const constant_1 = require("@/shared/constant");
-const customError_1 = require("@/utils/customError");
+const constant_1 = require("../shared/constant");
+const customError_1 = require("../utils/customError");
 class CodeController {
     constructor(_codeService) {
         this._codeService = _codeService;

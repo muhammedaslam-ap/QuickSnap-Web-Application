@@ -1,9 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.RefreshController = void 0;
-const constant_1 = require("@/shared/constant");
-const cookieHelper_1 = require("@/utils/cookieHelper");
-const customError_1 = require("@/utils/customError");
+const constant_1 = require("../shared/constant");
+const cookieHelper_1 = require("../utils/cookieHelper");
+const customError_1 = require("../utils/customError");
 class RefreshController {
     constructor(_jwtService) {
         this._jwtService = _jwtService;

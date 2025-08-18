@@ -14,7 +14,7 @@ console.log(corsOptionConfiguration_1.corsOptions);
 const cookie_parser_1 = __importDefault(require("cookie-parser"));
 const codeRoute_1 = __importDefault(require("./routes/codeRoute"));
 const express_rate_limit_1 = __importDefault(require("express-rate-limit"));
-const codeInjection_1 = require("@/di/codeInjection");
+const codeInjection_1 = require("./di/codeInjection");
 const constant_1 = require("./shared/constant");
 (0, connectDB_1.connectDB)();
 const app = (0, express_1.default)();

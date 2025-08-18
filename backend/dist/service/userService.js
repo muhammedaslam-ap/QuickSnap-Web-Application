@@ -1,9 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.UserService = void 0;
-const constant_1 = require("@/shared/constant");
-const bcrypt_1 = require("@/utils/bcrypt");
-const customError_1 = require("@/utils/customError");
+const constant_1 = require("../shared/constant");
+const bcrypt_1 = require("../utils/bcrypt");
+const customError_1 = require("../utils/customError");
 class UserService {
     constructor(_userRepository) {
         this._userRepository = _userRepository;

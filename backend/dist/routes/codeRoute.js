@@ -2,8 +2,8 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CodeRoutes = void 0;
 const express_1 = require("express");
-const codeInjection_1 = require("@/di/codeInjection");
-const authMiddleware_1 = require("@/middleware/authMiddleware");
+const codeInjection_1 = require("../di/codeInjection");
+const authMiddleware_1 = require("../middleware/authMiddleware");
 class CodeRoutes {
     constructor() {
         this.router = (0, express_1.Router)();

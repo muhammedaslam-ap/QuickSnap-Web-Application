@@ -3,7 +3,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.validateDTO = void 0;
 const zod_1 = require("zod");
 const constant_1 = require("../shared/constant");
-const customError_1 = require("@/utils/customError");
+const customError_1 = require("../utils/customError");
 const validateDTO = (schema) => {
     return async (req, res, next) => {
         try {

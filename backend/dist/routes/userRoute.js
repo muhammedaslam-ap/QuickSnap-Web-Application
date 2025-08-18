@@ -2,11 +2,11 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Routes = void 0;
 const express_1 = require("express");
-const userInjection_1 = require("@/di/userInjection");
-const validateDTO_1 = require("@/middleware/validateDTO");
-const registerValidation_1 = require("@/validation/registerValidation");
-const jwtService_1 = require("@/service/jwtService");
-const refreshController_1 = require("@/controller/refreshController");
+const userInjection_1 = require("../di/userInjection");
+const validateDTO_1 = require("../middleware/validateDTO");
+const registerValidation_1 = require("../validation/registerValidation");
+const jwtService_1 = require("../service/jwtService");
+const refreshController_1 = require("../controller/refreshController");
 const jwtService = new jwtService_1.JwtService();
 const refreshController = new refreshController_1.RefreshController(jwtService);
 class Routes {

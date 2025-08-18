@@ -1,7 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CodeRepository = void 0;
-const codeModel_1 = require("@/models/codeModel");
+const codeModel_1 = require("../models/codeModel");
 class CodeRepository {
     async addURL(data) {
         const urlData = await codeModel_1.codeModel.create(data);

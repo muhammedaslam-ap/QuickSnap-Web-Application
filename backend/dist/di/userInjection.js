@@ -1,10 +1,10 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.injectedUserController = void 0;
-const userController_1 = require("@/controller/userController");
-const userRepository_1 = require("@/repository/userRepository");
-const jwtService_1 = require("@/service/jwtService");
-const userService_1 = require("@/service/userService");
+const userController_1 = require("../controller/userController");
+const userRepository_1 = require("../repository/userRepository");
+const jwtService_1 = require("../service/jwtService");
+const userService_1 = require("../service/userService");
 const userRepository = new userRepository_1.UserRepository();
 const userService = new userService_1.UserService(userRepository);
 const jwtService = new jwtService_1.JwtService();

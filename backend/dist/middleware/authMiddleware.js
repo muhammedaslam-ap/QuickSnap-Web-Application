@@ -1,8 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.authMiddleware = void 0;
-const constant_1 = require("@/shared/constant");
-const jwtService_1 = require("@/service/jwtService");
+const constant_1 = require("../shared/constant");
+const jwtService_1 = require("../service/jwtService");
 const tokenService = new jwtService_1.JwtService();
 const authMiddleware = (req, res, next) => {
     try {
