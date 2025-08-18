@@ -1,15 +1,15 @@
 import { Request, Response } from "express";
-import { IUserService } from "@/interfaces/serviceInterfaces/IUserService";
-import { ITokenService } from "@/interfaces/tokenServiceInterface/tokenServiceInterface";
-import { CustomRequest } from "@/middleware/authMiddleware";
+import { IUserService } from "../interfaces/serviceInterfaces/IUserService";
+import { ITokenService } from "../interfaces/tokenServiceInterface/tokenServiceInterface";
+import { CustomRequest } from "../middleware/authMiddleware";
 import {
   ERROR_MESSAGES,
   HTTP_STATUS,
   SUCCESS_MESSAGES,
-} from "@/shared/constant";
-import { setAuthCookies } from "@/utils/cookieHelper";
-import { CustomError } from "@/utils/customError";
-import { RegisterDTO } from "@/validation/registerValidation";
+} from "../shared/constant";
+import { setAuthCookies } from "../utils/cookieHelper";
+import { CustomError } from "../utils/customError";
+import { RegisterDTO } from "../validation/registerValidation";
 
 export class UserController {
   constructor(

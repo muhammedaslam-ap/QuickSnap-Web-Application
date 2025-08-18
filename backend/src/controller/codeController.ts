@@ -1,12 +1,12 @@
 import { Request, Response } from "express";
-import { ICodeService } from "@/interfaces/serviceInterfaces/ICodeService";
-import { CustomRequest } from "@/middleware/authMiddleware";
+import { ICodeService } from "../interfaces/serviceInterfaces/ICodeService";
+import { CustomRequest } from "../middleware/authMiddleware";
 import {
   ERROR_MESSAGES,
   HTTP_STATUS,
   SUCCESS_MESSAGES,
-} from "@/shared/constant";
-import { CustomError } from "@/utils/customError";
+} from "../shared/constant";
+import { CustomError } from "../utils/customError";
 
 export class CodeController {
   constructor(private _codeService: ICodeService) {}

@@ -1,6 +1,6 @@
 import ms from "ms";
 import jwt, { JwtPayload, Secret } from "jsonwebtoken";
-import { ITokenService } from "@/interfaces/tokenServiceInterface/tokenServiceInterface";
+import { ITokenService } from "../interfaces/tokenServiceInterface/tokenServiceInterface";
 
 export class JwtService implements ITokenService {
   private _accessSecret: Secret;

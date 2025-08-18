@@ -1,13 +1,13 @@
 import { Request, Response } from "express";
-import { ITokenService } from "@/interfaces/tokenServiceInterface/tokenServiceInterface";
+import { ITokenService } from "../interfaces/tokenServiceInterface/tokenServiceInterface";
 import {
   ERROR_MESSAGES,
   HTTP_STATUS,
   SUCCESS_MESSAGES,
-} from "@/shared/constant";
-import { setAuthCookies } from "@/utils/cookieHelper";
-import { CustomError } from "@/utils/customError";
-import { CustomJwtPayload } from "@/middleware/authMiddleware";
+} from "../shared/constant";
+import { setAuthCookies } from "../utils/cookieHelper";
+import { CustomError } from "../utils/customError";
+import { CustomJwtPayload } from "../middleware/authMiddleware";
 
 export class RefreshController {
   constructor(private _jwtService: ITokenService) {}

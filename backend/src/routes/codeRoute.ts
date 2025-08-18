@@ -1,6 +1,6 @@
 import { Router, Request, Response } from "express";
-import { injectedCodeController } from "@/di/codeInjection";
-import { authMiddleware } from "@/middleware/authMiddleware";
+import { injectedCodeController } from "../di/codeInjection";
+import { authMiddleware } from "../middleware/authMiddleware";
 
 export class CodeRoutes {
   public router = Router();

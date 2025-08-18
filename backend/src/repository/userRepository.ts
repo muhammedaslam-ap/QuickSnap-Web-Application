@@ -1,6 +1,6 @@
-import { IUserRepository } from "@/interfaces/repositoryInterfaces/IUserRepository";
+import { IUserRepository } from "../interfaces/repositoryInterfaces/IUserRepository";
 import { TUserRegister, TUserModel } from "../types/userType";
-import { userModel } from "@/models/userModel";
+import { userModel } from "../models/userModel";
 
 
 export class UserRepository implements IUserRepository{

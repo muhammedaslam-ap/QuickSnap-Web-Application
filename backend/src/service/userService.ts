@@ -1,9 +1,9 @@
-import { IUserRepository } from "@/interfaces/repositoryInterfaces/IUserRepository";
-import { IUserService } from "@/interfaces/serviceInterfaces/IUserService";
-import { ERROR_MESSAGES, HTTP_STATUS } from "@/shared/constant";
-import { TUserLogin, TUserModel, TUserRegister } from "@/types/userType";
-import { comparePassword, hashPassword } from "@/utils/bcrypt";
-import { CustomError } from "@/utils/customError";
+import { IUserRepository } from "../interfaces/repositoryInterfaces/IUserRepository";
+import { IUserService } from "../interfaces/serviceInterfaces/IUserService";
+import { ERROR_MESSAGES, HTTP_STATUS } from "../shared/constant";
+import { TUserLogin, TUserModel, TUserRegister } from "../types/userType";
+import { comparePassword, hashPassword } from "../utils/bcrypt";
+import { CustomError } from "../utils/customError";
 
 
 export class UserService implements IUserService{

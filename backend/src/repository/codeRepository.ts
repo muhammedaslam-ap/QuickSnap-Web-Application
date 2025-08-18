@@ -1,6 +1,6 @@
-import { ICodeRepository } from "@/interfaces/repositoryInterfaces/ICodeRepository";
-import { codeModel } from "@/models/codeModel";
-import { TAddCode, TCode } from "@/types/codeType";
+import { ICodeRepository } from "../interfaces/repositoryInterfaces/ICodeRepository";
+import { codeModel } from "../models/codeModel";
+import { TAddCode, TCode } from "../types/codeType";
 
 export class CodeRepository implements ICodeRepository {
   async addURL(data: TAddCode): Promise<TCode> {

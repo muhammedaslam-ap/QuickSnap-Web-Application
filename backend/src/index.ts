@@ -13,7 +13,7 @@ console.log(corsOptions);
 import cookieParser from "cookie-parser";
 import codeRoute from "./routes/codeRoute";
 import rateLimit from "express-rate-limit";
-import { injectedCodeController } from "@/di/codeInjection";
+import { injectedCodeController } from "./di/codeInjection";
 import { ERROR_MESSAGES } from "./shared/constant";
 
 connectDB();

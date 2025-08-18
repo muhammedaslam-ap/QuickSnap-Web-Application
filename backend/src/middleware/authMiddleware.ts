@@ -1,7 +1,7 @@
 import { JwtPayload } from "jsonwebtoken";
 import { Request, Response, NextFunction } from "express";
-import { ERROR_MESSAGES, HTTP_STATUS } from "@/shared/constant";
-import { JwtService } from "@/service/jwtService";
+import { ERROR_MESSAGES, HTTP_STATUS } from "../shared/constant";
+import { JwtService } from "../service/jwtService";
 
 const tokenService = new JwtService();
 

@@ -2,7 +2,7 @@
 import { Request, Response, NextFunction } from "express";
 import { AnyZodObject, ZodError } from "zod";
 import { HTTP_STATUS } from "../shared/constant";
-import { CustomError } from "@/utils/customError";
+import { CustomError } from "../utils/customError";
 
 export const validateDTO = (schema: AnyZodObject) => {
   return async (req: Request, res: Response, next: NextFunction) => {

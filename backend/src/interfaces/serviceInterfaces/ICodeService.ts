@@ -1,4 +1,4 @@
-import { TAddCode, TCode } from "@/types/codeType";
+import { TAddCode, TCode } from "../../types/codeType";
 
 export interface ICodeService {
   addURL(data: TAddCode): Promise<TCode>;

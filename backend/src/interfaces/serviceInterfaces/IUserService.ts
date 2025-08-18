@@ -1,4 +1,4 @@
-import { TUserLogin, TUserModel, TUserRegister } from "@/types/userType";
+import { TUserLogin, TUserModel, TUserRegister } from "../../types/userType";
 
 export  interface IUserService{
     registerUser(data:TUserRegister):Promise<void>;

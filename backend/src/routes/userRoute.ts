@@ -1,9 +1,9 @@
 import { Router, Request, Response } from "express";
-import { injectedUserController } from "@/di/userInjection";
-import { validateDTO } from "@/middleware/validateDTO";
-import { RegisterSchema } from "@/validation/registerValidation";
-import { JwtService } from "@/service/jwtService"; 
-import { RefreshController } from "@/controller/refreshController";
+import { injectedUserController } from "../di/userInjection";
+import { validateDTO } from "../middleware/validateDTO";
+import { RegisterSchema } from "../validation/registerValidation";
+import { JwtService } from "../service/jwtService"; 
+import { RefreshController } from "../controller/refreshController";
 
 const jwtService = new JwtService(); 
 const refreshController = new RefreshController(jwtService); 

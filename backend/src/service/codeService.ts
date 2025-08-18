@@ -1,6 +1,6 @@
-import { ICodeRepository } from "@/interfaces/repositoryInterfaces/ICodeRepository";
-import { ICodeService } from "@/interfaces/serviceInterfaces/ICodeService";
-import { TAddCode, TCode } from "@/types/codeType";
+import { ICodeRepository } from "../interfaces/repositoryInterfaces/ICodeRepository";
+import { ICodeService } from "../interfaces/serviceInterfaces/ICodeService";
+import { TAddCode, TCode } from "../types/codeType";
 
 export class CodeService implements ICodeService {
   constructor(private _codeRepository: ICodeRepository) {}
