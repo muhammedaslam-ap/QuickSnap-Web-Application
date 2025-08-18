@@ -1,7 +1,7 @@
-import { UserController } from "@/controller/userController";
-import { UserRepository } from "@/repository/userRepository";
-import { JwtService } from "@/service/jwtService";
-import { UserService } from "@/service/userService";
+import { UserController } from "../controller/userController";
+import { UserRepository } from "../repository/userRepository";
+import { JwtService } from "../service/jwtService";
+import { UserService } from "../service/userService";
 
 
 const userRepository = new UserRepository();
